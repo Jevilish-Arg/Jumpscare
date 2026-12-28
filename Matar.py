@@ -1,18 +1,15 @@
-"""2. Evitar que se inicie con Windows
-Eso se logra eliminando el acceso directo de la carpeta de "Inicio":
-
-Opción rápida: Eliminar manualmente
-Presioná Win + R, escribí:
-
-makefile
-Copiar
-Editar
-shell:startup
+"""
+Eliminar manualmente
+Win + R:
+-makefile
+-Copiar
+-Editar
+-shell:startup
 Se abrirá la carpeta de Inicio automático de tu usuario.
 
-Eliminá el acceso directo llamado misterioso.lnk (o como lo hayas llamado).
+Eliminar el acceso directo misterioso.lnk (o como se llame).
 
-Opción desde Python:
+Desde Python:
 """
 import os
 
